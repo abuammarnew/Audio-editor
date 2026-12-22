@@ -1,0 +1,25 @@
+{
+  "background_color": "#0b0f17",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "Audioeditor",
+  "orientation": "any",
+  "scope": "/",
+  "short_name": "مهندس صوتك - audio editor",
+  "start_url": "https://alaayalarabi12.github.io/Abuammarproject/?v=6",
+  "theme_color": "#0b0f17",
+  "id": "https://alaayalarabi12.github.io/Abuammarproject/?v=6",
+  "description": "تطبيق احترافي وبسيط لهندسة الصوت على الجوال",
+  "icons": [
+    {
+      "src": "ic_launcher.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "playstore.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
