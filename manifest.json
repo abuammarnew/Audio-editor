@@ -4,11 +4,11 @@
   "display": "standalone",
   "name": "Audioeditor",
   "orientation": "any",
-  "scope": "/",
+  "scope": "/Audio-editor/",
   "short_name": "مهندس صوتك - audio editor",
-  "start_url": "https://alaayalarabi12.github.io/Abuammarproject/?v=6",
+  "start_url": "https://abuammarnew.github.io/Audio-editor/?v=1",
   "theme_color": "#0b0f17",
-  "id": "https://alaayalarabi12.github.io/Abuammarproject/?v=6",
+  "id": "https://abuammarnew.github.io/Audio-editor/?v=1",
   "description": "تطبيق احترافي وبسيط لهندسة الصوت على الجوال",
   "icons": [
     {
