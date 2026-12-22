@@ -3,7 +3,7 @@
     "relation": ["delegate_permission/common.handle_all_urls"],
     "target": {
       "namespace": "android_app",
-      "package_name": "io.github.alaayalarabi12.twa",
+      "package_name": "io.github.abuammarnew.twa",
       "sha256_cert_fingerprints": [
         "96:87:78:96:13:60:B3:CE:EE:30:2E:71:92:F6:DD:16:62:B3:08:EB:ED:79:7F:C4:66:07:96:4B:39:D0:91:55"
       ]
